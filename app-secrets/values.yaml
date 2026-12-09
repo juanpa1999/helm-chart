@@ -23,12 +23,14 @@ refreshInterval: 1h
 
 # db-secret (clave DB_PASSWORD) -> chart backend (db.passwordSecret).
 db:
+  enabled: true
   secretName: db-secret
   secretKey: DB_PASSWORD
   keyVaultSecret: db-password
 
 # docker-registry-secret (dockerconfigjson) -> chart frontend (imagePullSecrets).
 dockerRegistry:
+  enabled: true
   secretName: docker-registry-secret
   keyVaultSecret: docker-registry-token
   server: https://index.docker.io/v1/
